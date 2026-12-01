@@ -4,7 +4,27 @@ Game kinh dị góc nhìn thứ nhất phong cách Cursed Digicam (máy ảnh k�
 
 ## Chơi ngay
 
-Mở file `index.html` bằng trình duyệt — không cần cài đặt, không cần server. Hoặc chơi tại GitHub Pages: https://ngocminh345.github.io/may-anh-bi-nguyen-ktx-404/
+Chơi tại GitHub Pages: https://ngocminh345.github.io/may-anh-bi-nguyen-ktx-404/
+
+Hoặc chạy local: mở file `index.html` bằng trình duyệt, hay chạy server tĩnh rồi mở http://localhost:8000:
+
+```bash
+python3 -m http.server 8000
+```
+
+## Cấu trúc project
+
+```
+may-anh-bi-nguyen-ktx-404/
+├── index.html            # Trang chính: khung LCD, HUD, album, màn hình kết thúc
+├── css/
+│   └── style.css         # Toàn bộ giao diện (LCD, HUD, scanline, vignette...)
+├── js/
+│   ├── game.js           # Toàn bộ logic game (FPS, FLASH/IR, chụp dị thường, thực thể, pin...)
+│   └── vendor/
+│       └── three.min.js  # Three.js (đóng gói sẵn, không cần CDN)
+└── README.md
+```
 
 ## Bối cảnh
 
@@ -22,5 +42,5 @@ Năm 2004, ký túc xá 404 bị bỏ hoang. Bạn mang theo chiếc máy ảnh 
 
 ## Công nghệ
 
-- Một file HTML duy nhất: HTML5 + CSS3 + JavaScript thuần, Three.js (đóng gói sẵn trong file), Web Audio API tạo âm thanh (màn trập, tim đập, rè điện, bước chân)
+- HTML5 + CSS3 + JavaScript thuần, Three.js (đóng gói sẵn trong `js/vendor/`), Web Audio API tạo âm thanh (màn trập, tim đập, rè điện, bước chân)
 - Responsive, hỗ trợ chuột + bàn phím và cảm ứng
